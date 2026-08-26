@@ -1,0 +1,13 @@
+# dsh-kimi-usage plugin registration patch.
+#
+# Inserts the kimi-usage row into the web profile roster.
+# The host half (exports ".") serves GET /api/kimi-usage/usages: it resolves the
+# kimi-coding API key through the credentials service (env name from settings
+# llm-pi-ai.providers.kimi-coding.apiKeyEnv, fallback KIMI_CODING_API_KEY) and
+# fetches https://api.kimi.com/coding/v1/usages.
+# The browser half (exports "./client") renders a gauge icon in the sidebar
+# footer (sidebar.footer.action) whose click opens a shell.overlay dialog with
+# meter bars for the 5-hour window and the weekly quota.
+- insert:
+    - id: kimi-usage
+      name: 'dsh-kimi-usage'
