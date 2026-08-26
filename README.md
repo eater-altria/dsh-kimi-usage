@@ -19,11 +19,29 @@ API key，查询 Kimi Coding 限额用量，并在 dsh 网页**侧栏底部**（
   图标与 `shell.overlay` 弹窗，计量条按使用率变色（<60% 蓝 / 60–85% 橙 / ≥85% 红），
   支持手动刷新。
 
-## 安装 / 更新
+## 安装
+
+本包已发布到 npm（[`dsh-kimi-usage`](https://www.npmjs.com/package/dsh-kimi-usage)），
+直接用 dsh 的插件命令安装即可：
 
 ```sh
-dsh plugin --profile web add /Users/altriayu/project/dsh-kimi-usage
-# 确认 ~/.dsh/profiles/web/package.json 的 dsh.profile.bundles 包含 "dsh-kimi-usage"
+dsh plugin --profile web add dsh-kimi-usage
 ```
 
-修改本目录源码后，重启 `dsh web` 生效。
+安装后重启 `dsh web` 生效。
+
+## 更新
+
+```sh
+dsh plugin --profile web update dsh-kimi-usage
+```
+
+然后重启 `dsh web`。
+
+## 本地开发
+
+修改本目录源码后，以本地路径重装并重启 `dsh web`：
+
+```sh
+dsh plugin --profile web add /path/to/dsh-kimi-usage
+```
