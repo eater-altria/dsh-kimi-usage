@@ -1,7 +1,6 @@
 {
   "name": "dsh-kimi-usage",
   "version": "1.0.0",
-  "private": true,
   "description": "Kimi Coding 用量仪表盘：读取 dsh 的 Kimi Coding API key，查询 5 小时与周限额，侧栏底部图标 + 弹窗计量条展示。",
   "type": "module",
   "main": "lib/index.js",
